@@ -42,7 +42,7 @@ export const skills: { group: string; items: string[] }[] = [
 export type Duty = string | { text: string; href: string };
 export const experience: { period: string; title: string; items: Duty[] }[] = [
   {
-    period: "2026.05 – 현재",
+    period: "2026.05 – 2026.11",
     title: "코코에이치 · 백엔드 개발",
     items: [
       {
