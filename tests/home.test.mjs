@@ -9,9 +9,9 @@ test("첫 화면: 사이트 제목은 두 줄 도트 캔버스 + 읽히는 대�
   assert.match(html, /<noscript>[\s\S]*Suyoung(&#39;|')s Portfolio[\s\S]*<\/noscript>/);
 });
 
-test("브라우저 탭 제목은 Suyoung's Portfolio", async () => {
+test("브라우저 탭 제목은 IT System Developer", async () => {
   const html = await readDist("index.html");
-  assert.match(html, /<title>Suyoung(&#39;|')s Portfolio · Backend Developer<\/title>/);
+  assert.match(html, /<title>Suyoung(&#39;|')s Portfolio · IT System Developer<\/title>/);
   const spec = await readDist("projects/ca2sa/index.html");
   assert.match(spec, /<title>CA2SA \| Suyoung(&#39;|')s Portfolio<\/title>/);
 });
