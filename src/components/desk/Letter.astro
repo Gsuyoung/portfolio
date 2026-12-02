@@ -20,7 +20,7 @@ const github = profile.github.replace("https://", "");
     <div><div class="label">To</div><div class="who">HIRING TEAM</div><div class="addr">{github}</div></div>
   </div>
   <div class="body">
-    <p class="dear">안녕하세요, 백엔드 개발자 {profile.name}입니다.</p>
+    <p class="dear">안녕하세요, {profile.role} {profile.name}입니다.</p>
     {letterParagraphs(profile).map((p) => <p>{p}</p>)}
   </div>
   <div class="foot">
@@ -31,11 +31,10 @@ const github = profile.github.replace("https://", "");
 
 <style>
   .letter {
-    position: absolute;
-    left: 40%;
-    top: 120px;
+    position: relative;
     width: 40%;
     min-height: 520px;
+    margin: 120px 0 0 40%;
     transform: rotate(6deg);
     z-index: 3;
     display: grid;
@@ -110,13 +109,10 @@ const github = profile.github.replace("https://", "");
   }
   @media (max-width: 900px) {
     .letter {
-      position: relative;
-      left: auto;
-      top: auto;
       width: 92%;
       min-height: 0;
       justify-self: end;
-      margin-top: -40px;
+      margin: -40px 0 0;
       transform: rotate(2.5deg);
     }
   }

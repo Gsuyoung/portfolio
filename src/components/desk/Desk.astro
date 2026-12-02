@@ -15,7 +15,8 @@ import Sticker from "./Sticker.astro";
 <style>
   .desk {
     position: relative;
-    height: 700px;
+    min-height: 700px;
+    padding-bottom: 40px;
   }
   .desk :global(.cover .name) {
     height: 100%;
@@ -27,7 +28,7 @@ import Sticker from "./Sticker.astro";
       width: 100%;
     }
     .desk {
-      height: auto;
+      min-height: 0;
       display: grid;
       padding: 10px 6px 20px;
     }

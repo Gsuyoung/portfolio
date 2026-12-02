@@ -6,19 +6,20 @@ export const profile = {
   nameEn: "GU SUYOUNG",
   // 서명 칸에 고정폭 이탤릭으로 표시됩니다.
   nameSign: "Suyoung Gu",
-  role: "Backend Developer",
+  role: "IT System Developer",
   // 이력 기록부와 기술 명세서에 찍히는 문서 번호
   docNo: "GSY-2026-001",
   // 이력 기록부 §01 소개. 문단마다 한 줄씩.
   about: [
-    "기능 너머 데이터 정합성과 서비스 안정성까지 고민하는 백엔드 개발자입니다.",
-    "Spring Boot · JPA 기반 REST API 개발과 인증 · 권한 처리를 주로 다룹니다.",
+    "약 7개월간 Java 백엔드 개발자로 근무하며 시스템 설계부터 개발, 배포 및 유지보수까지 경험했습니다.",
+    "Spring Boot · JPA 기반 REST API 개발을 중심으로 데이터베이스 설계 및 관리, 인증 · 권한 처리, 외부 시스템 연동, 서버 환경 설정 및 장애 대응 업무를 수행했습니다.",
   ],
   // 첫 화면 서신에 쓰는 문단. 비워 두면 about 을 그대로 씁니다.
   letter: [
-    "산업경영공학을 전공하며 데이터와 프로세스에 관심을 가졌고, 지금은 백엔드 개발자로 API 개발부터 인증 · 세션 관리, 서버 배포까지 경험하고 있습니다.",
-    "기능이 동작하는 데서 끝내지 않으려 합니다. 로그아웃한 쿠키가 재로그인 뒤 다시 유효해지는 문제를 찾아 로그인마다 고유한 세션 ID를 발급하도록 바꾼 것처럼, 원인을 찾아 반복되지 않게 만드는 일을 중요하게 생각합니다.",
-    "프론트엔드와 API 명세를 함께 맞춰 가고, 처음 맡는 기술도 배우며 해결하는, 함께 일하기 편한 개발자가 되고 싶습니다.",
+    "산업경영공학을 전공하며 데이터와 업무 프로세스에 관심을 갖게 되었고, 이후 개발을 배우며 이를 실제 시스템으로 구현하는 경험을 쌓았습니다.",
+    "실무에서는 새로운 기능을 개발하는 것뿐만 아니라 기존 코드를 분석하고, 운영 환경에서 발생하는 다양한 문제를 해결하는 과정도 경험했습니다. 단순히 오류를 해결하는 데 그치지 않고 왜 문제가 발생했는지, 같은 문제가 반복되지 않으려면 어떻게 해야 하는지를 고민하는 과정에 흥미를 느꼈습니다.",
+    "처음 접하는 기술이나 업무는 관련 문서를 찾아보고 직접 테스트하며 이해하려고 노력합니다. 혼자 해결하기 어려운 부분은 동료와 소통하며 해결 방법을 찾아왔습니다.",
+    "아직 배워야 할 부분이 많지만, 맡은 업무에 책임감을 가지고 꾸준히 역량을 쌓아가며 안정적인 시스템을 만드는 데 기여할 수 있는 개발자로 성장하고 싶습니다.",
   ] as string[],
   github: "https://github.com/Gsuyoung",
   email: "suyoung606123@gmail.com",
@@ -33,7 +34,7 @@ export const skills: { group: string; items: string[] }[] = [
   { group: "Data", items: ["MariaDB", "MySQL", "Redis"] },
   { group: "API", items: ["REST API", "Swagger UI", "Postman"] },
   { group: "Collaboration", items: ["Git · GitHub", "Bitbucket", "Jira"] },
-  { group: "Infra", items: ["Docker", "NCP Object Storage", "NCP Global Edge"] },
+  { group: "Infra", items: ["Docker", "Rocky Linux", "Nginx", "NCP Object Storage", "NCP Global Edge"] },
   { group: "Tool", items: ["IntelliJ IDEA", "DBeaver", "Termius"] },
 ];
 
